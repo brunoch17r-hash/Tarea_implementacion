@@ -3,42 +3,43 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Sabores de Origen | Menú Digital</title>
+  <title>DesconectaMente | Dependencia Digital en Jóvenes</title>
 
-  <!-- Tailwind CSS -->
+  <!-- Framework CSS: Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
     tailwind.config = {
+      darkMode: 'class',
       theme: {
         extend: {
           fontFamily: {
             sans: ['Plus Jakarta Sans', 'system-ui', 'sans-serif'],
-            serif: ['Playfair Display', 'Georgia', 'serif'],
           },
         },
       },
     };
   </script>
 
-  <!-- Tipografías -->
+  <!-- Tipografía Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
 
-  <!-- Estilos personalizados -->
+  <!-- Hoja de estilos personalizada -->
   <link rel="stylesheet" href="styles.css" />
 </head>
-<body class="bg-stone-50 text-stone-900 antialiased">
+<body class="bg-slate-50 text-slate-900 antialiased transition-colors duration-300">
+  <!-- Contenedor raíz donde React renderiza toda la página -->
   <div id="root"></div>
 
-  <!-- React 18 & ReactDOM -->
+  <!-- Framework JS: React 18 y ReactDOM -->
   <script crossorigin src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
   <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
 
-  <!-- Babel para JSX en el navegador -->
+  <!-- Babel Standalone (traduce JSX en el navegador) -->
   <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
 
-  <!-- Lógica de la aplicación -->
+  <!-- Código de la aplicación -->
   <script type="text/babel" src="app.js"></script>
 </body>
 </html>
